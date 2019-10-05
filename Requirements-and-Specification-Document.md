@@ -37,9 +37,37 @@ Club 4 U have detail information about SNU clubs, so we can target SNU students.
 
 ### 4. User Stories
 
-#### 1. 
+## 1. Sign Up
+* Actors
+  - All users
+* Precondition
+  - Users are not logged in
+* Trigger
+  - User clicks on the "Sign Up" button
+* Scenario
+  - User fills out "ID", "Password", "Password Confirmation", "E-mail"
+  - User select interest category
+  - User clicks 'confirm' button to complete sign up. Then user can show alert message "Sign up Success"
+* Exception
+  - User does not fill all essential blanks and click 'confirm' button
+* Acceptance Test
+```
+Given user are in any page with 'Sign up' button
+When user click 'Sign up' button
+Then user should redirect to sign up page
+
+Given user does not fill all essential blanks
+When user click 'confirm' button
+Then user should see alert with information about omitted blanks 
+
+Given user fill all essential blanks
+When user click 'confirm' button
+Then user should see 'Sign up Complete' alert and redirect to main page
+```
+
 
 * future iteration (which will be implemented but not specified yet)
+- User should confirm their e-mail with SNU mail.
 
 
 
