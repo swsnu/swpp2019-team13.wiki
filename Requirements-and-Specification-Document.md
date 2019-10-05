@@ -10,30 +10,30 @@ After providing services based on clubs in SNU, it is possible to expand the sco
 
 ### 2. Customer
 
-1. Club Manager - who want to advertise own club
-2. Club Joiner - who want to join a club
-3. Club Maker - who want to gather people to make new club
+1. Club Managers - who want to advertise their club
+2. Club Joiners - who want to join a club
+3. Club Makers - who want to gather people to make a new club
 
 * Future customer (who will be targeted later)
-- Not only for SNU students, but also Other university, college students
-- People who wants to join/advertise/make intercollegiate clubs, academy, small meeting
+  - Not only for SNU students, but also other university, college students
+  - People who wants to join/advertise/make **intercollegiate** clubs, academy, small meeting
 
 ### 3. Competitive Landscape
 
 1. SNULife PR Board / Everytime
 
-On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. It is not easy to see because it is just a list of posts and there is no classification system between clubs and societies. You can check the recruitment announcement of the club and also learn how to recruit only through search. Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
+    - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. It is not easy to see because it is just a list of posts and there is no classification system between clubs and societies. You can check the recruitment announcement of the club and also learn how to recruit only through search. Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
 With Club 4 U, users can easily find interested club and how to recruit in well-organized service. And they can immediately apply the club through 'Club Application Integration System'.
 
-2. CampusPick
+1. CampusPick
 
-Since Campuspick aims intercollegiate clubs, there is little information with clubs in SNU.
+    - Since Campuspick aims intercollegiate clubs, there is little information with clubs in SNU.
 Club 4 U have detail information about SNU clubs, so we can target SNU students.
 
 * Other differences
 
-- Show Acceptance Rate for each clubs
-- Give Announcement for club maker when target number of joiner gathered.
+  - Show Acceptance Rate for each clubs
+  - Give Announcement for club maker when target number of joiner gathered.
 
 ### 4. User Stories
 
