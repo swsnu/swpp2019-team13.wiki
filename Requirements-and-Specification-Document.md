@@ -21,18 +21,18 @@ After providing services based on clubs in SNU, it is possible to expand the sco
 
 1. SNULife PR Board / Everytime
 
-    - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. It is not easy to see because it is just a list of posts and there is no classification system between clubs and societies. You can check the recruitment announcement of the club and also learn how to recruit only through search. Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
-With Club 4 U, users can easily find interested club and how to recruit in well-organized service. And they can immediately apply the club through 'Club Application Integration System'.
+    - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. However, it is not easy to see those things because it is just an unsorted list of posts and there is no proper classification system between clubs and societies. You can check the recruitment announcement of the club and learn how to apply only through directly search for a specific club. Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
+With Club4U, users can easily find interested club and know how to apply in our well-organized service. And they can immediately apply the club through our integrated system.
 
 1. CampusPick
 
     - Since Campuspick aims intercollegiate clubs, there is little information with clubs in SNU.
-Club 4 U have detail information about SNU clubs, so we can target SNU students.
+Club4U have detail information especially about SNU clubs, so we can target SNU students.
 
 * Other differences
 
-  - Show Acceptance Rate for each clubs
-  - Give Announcement for club maker when target number of joiner gathered.
+  - Club4U shows Acceptance Rate for each clubs
+  - Club4U provides announcement for the club maker when target number of joiner is gathered.
 
 ## 4. User Stories
 
