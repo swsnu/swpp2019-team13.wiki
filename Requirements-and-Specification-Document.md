@@ -1,5 +1,5 @@
 # **_Club For You_**<br></br> : Requirements and Specification Document
-_09/24/2019, version 1.0_  
+_10/05/2019, version 1.0_  
 
 ## 1. Project Abstract
 
@@ -281,4 +281,4 @@ Then load existing application form
 
 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ  
 *__Document Revision History>__*
-* _Rev. 1.0 ㅡ 2019-09-24 ㅡ initial version_
+* _Rev. 1.0 ㅡ 2019-10-05 ㅡ initial version_
