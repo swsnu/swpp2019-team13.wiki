@@ -184,11 +184,78 @@ When user click 'Like' button
 Then user should see alert 'You should write in length between <minimum length> and <maximum length>' with information about corresponding blanks
 ```
 
+### 6. View My Page
+* Actors
+  - All users
+* Precondition
+  - Users should be logged in
+* Trigger
+  - User clicks 'My Page' button
+* Scenario
+  - User clicks 'My Page' button.
+  - Page redirect my page.
+  - My Page shows user information (name, email, interest) Like Tab, Application state Tab, My Article Tab and Manage Tab.
+* Exception
+* Acceptance Test
+```
+when user click 'My Page' button
+Then page redirect to My Page and user can see user information,
+Like Tab, Application state Tab, and Manage Tab.
 
+Given user is in My Page
+When user click Like Tab
+Then user should see club cards which user clicked 'Like' button
+
+Given user is in My Page
+When user click My Article Tab
+Then user should see their articles
+
+Given user is in My Page
+When user click Application state Tab
+Then user should see acceptance rate, application of applied clubs
+
+Given user is in My Page
+When user click Manager Tab
+Then user should see applicant and their application of their club as manager
+```
+
+### 7. Manage Club Information
+* Actors
+  - Club manager
+* Precondition
+  - Users should be logged in and have their own club.
+  - Users are in Manager Tab in My Page.
+* Trigger
+  - User clicks club name which in Manager Tab.
+* Scenario
+  - User clicks club name in Manager Tab.
+  - Page redirect club manage page. It has forms to edit club's name, poster, tag.
+  - Page also has Config Application from button, Show Applicant, Save button.
+* Exception
+  - Name, tag blank are empty and user click save button.
+* Acceptance Test
+```
+Given user is in Manager Tab of My Page
+When user click specific club name
+Then page should redirect to club manage page
+
+Given user is in club manage page
+When user click 'Show Applicant' button
+Then user should see list of applicants and 'Show application' button.
+
+Given user does not fill blanks of name, tag of club
+When user click 'Save' button
+Then user should see alert with information about omitted blanks
+
+Given user fills blanks of name, tag of club
+When user click 'Save' button
+Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
+```
 
 * future iteration (which will be implemented but not specified yet)
   - User should confirm their e-mail with SNU mail.
-  - User can temporary save their application 
+  - User can temporary save their application
+  - Club manager can edit application form of their club only when it's application period
 
 ## 5. User Interface Requirements
 
