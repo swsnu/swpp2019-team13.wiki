@@ -20,8 +20,9 @@ After providing services based on clubs in SNU, it is possible to expand the sco
 ## 3. Competitive Landscape
 
 1. SNULife PR Board / Everytime
-    - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. However, it is not easy to see those things because it is just an unsorted list of posts and there is no proper classification system between clubs and societies. You can check the recruitment announcement of the club and learn how to apply only through directly search for a specific club. Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
-With Club4U, users can easily find interested club and know how to apply in our well-organized service. And they can immediately apply the club through our integrated system.
+    - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. However, it is not easy to see those things because it is just an unsorted list of posts and there is no proper classification system between clubs and societies. You have to check the recruitment announcement of the club and learn how to apply only by directly search for a specific club.
+    - Also, even if you know how to recruit, you will have to go through the troublesome process of filling out specific forms of application and sending an e-mail to the president.
+    - With Club4U, users can easily find interested club and know how to apply in our well-organized service. And they can immediately apply the club through our integrated system.
 
 2. CampusPick
     - Since Campuspick aims intercollegiate clubs, there is little information with clubs in SNU.
