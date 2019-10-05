@@ -90,20 +90,31 @@ Then user success log in with no alert
 
 ### 3. View Club List
 * Actors
-  - Club joiner
+  - Joiners : users who want to join a new club
 * Precondition
-  - Users should be logged in
+  - Users who signed up and logged in
 * Trigger
-  - User clicks on the "Main Page" button
+  - User moved to club list page
 * Scenario
-
-* Exception
+  - On the screen, there are recommended club tab buttons, categorized club tab buttons, and a list of club cards on the screen. Initially, the recommended clubs tab is activated.
+  - When clicking ‘recommended club tab buttons’, the recommended clubs tab is activated, and when clicking ‘categorized club tab buttons’, then the categorized clubs tab is activated.
+  - On the recommended clubs tab, in order of high recommendation, the club lists are shown in club card shape. On the categorized clubs tab, category selection buttons are shown (with default category is selected), and by the selection, sorted club lists by category is shown in club card shape. Each club card includes club’s title, photo(poster), and slogan.
+  - If user changes a category while the categorized clubs tab is active, the club list is rearranged to match the newly selected category. (category : music, arts, athletics, or clubs that user gave ‘like’, user’s college’s club, club in time user can be active.)
 * Acceptance Test
 ```
+Given(common) authorized user, club list page
+When navigating to the club list page
+Then buttons, card list present on the screen. activate the recommended club tab first.
 
+When clicking the recommended club tab button, or right after navigating to the page
+Then show club card list sorted by recommendation.
 
+When clicking the categorized club tab button, or change category on category selection button
+Then category selection button present on the screen. show lists of club which is in category that user selects.
+
+Whenever
+Then each club card has a name, photo and slogan.
 ```
-
 
 
 ### 4. View Detail Club Advertisement
