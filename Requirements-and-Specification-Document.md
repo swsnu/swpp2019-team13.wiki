@@ -27,13 +27,6 @@ With Club4U, users can easily find interested club and know how to apply in our 
     - Since Campuspick aims intercollegiate clubs, there is little information with clubs in SNU.
 Club4U have detail information especially about SNU clubs, so we can target SNU students.
 
-3. University Application Support Service
-    - It is an integrated support service that allows applications to be placed at all universities within one service. We will apply this idea to the club.
-
-4.   Google form 
-    - It is an application form used by many clubs. However, there are some drawbacks to this: 1. If you go out in the middle of writing, you have to rewrite it. 2. There can be several submissions from one applicant. 3. The applicant cannot confirm that the submission was successful. We will solve these problems through integrated apply service.
-
-
 
 * Other differences
 
