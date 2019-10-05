@@ -37,7 +37,7 @@ Club 4 U have detail information about SNU clubs, so we can target SNU students.
 
 ### 4. User Stories
 
-## 1. Sign Up
+1. Sign Up
 * Actors
   - All users
 * Precondition
