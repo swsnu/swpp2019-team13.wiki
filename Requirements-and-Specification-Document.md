@@ -40,7 +40,7 @@ Club4U have detail information especially about SNU clubs, so we can target SNU 
 * Actors
   - All users
 * Precondition
-  - Users are not logged in
+  - User is not logged in
 * Trigger
   - User clicks on the "Sign Up" button
 * Scenario
@@ -68,7 +68,7 @@ Then user should see 'Sign up Complete' alert and redirect to main page
 * Actors
   - All users
 * Precondition
-  - Users who registered Club 4 U and are not logged in
+  - User who registered Club 4 U and are not logged in
 * Trigger
   - User clicks on the "Sign In" button
 * Scenario
@@ -92,7 +92,7 @@ Then user success log in with no alert
 * Actors
   - Joiners : users who want to join a new club
 * Precondition
-  - Users who signed up and logged in
+  - User is signed up and logged in
 * Trigger
   - User moved to club list page
 * Scenario
@@ -147,7 +147,7 @@ Then club detail modal closed.
 * Actors
   - Club joiner
 * Precondition
-  - Users should be logged in and watching club detail modal
+  - User should be logged in and watching club detail modal
 * Trigger
   - User clicks 'Apply' button
 * Scenario
@@ -188,7 +188,7 @@ Then user should see alert 'You should write in length between <minimum length> 
 * Actors
   - All users
 * Precondition
-  - Users should be logged in
+  - User should be logged in
 * Trigger
   - User clicks 'My Page' button
 * Scenario
@@ -223,8 +223,8 @@ Then user should see applicant and their application of their club as manager
 * Actors
   - Club manager : users who manages a club
 * Precondition
-  - Users should be logged in and have their own club.
-  - Users are in Manager Tab in My Page.
+  - User should be logged in and have their own club.
+  - User is in Manager Tab in My Page.
 * Trigger
   - User clicks club name which in Manager Tab.
 * Scenario
@@ -256,7 +256,7 @@ Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
 * Actors
   - Club manager : users who manages a club
 * Precondition
-  - have at least one club the user is managing
+  - There exists at least one club that the user is managing
 * Trigger
   -  User clicks 'the application form setting button' on the application management page.
 * Scenario
@@ -274,7 +274,7 @@ Then load existing application form
 * Actors
   - Club manager : users who manages a club
 * Precondition
-  - the user should be logged in, the club must be already exists in real world (not in our service)
+  - User should be logged in, the club must be already exists in real world (not in our service)
 * Trigger
   -  the user clicks ‘Register’ button in Club List page
 * Scenario
