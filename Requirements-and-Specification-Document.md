@@ -254,11 +254,6 @@ When user click 'Save' button
 Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
 ```
 
-* future iteration (which will be implemented but not specified yet)
-  - User should confirm their e-mail with SNU mail.
-  - User can temporary save their application
-  - Club manager can edit application form of their club only when it's application period
-
 ### 8. Manage Club Application form
 * Actors
   - Club manager : users who manages a club
@@ -277,7 +272,15 @@ When after the application form feature is activated
 Then load existing application form
 ```
 
-## 5. User Interface Requirements
+## 5. Future Iteration
+
+Below are which will be implemented but not specified yet
+
+  - User should confirm their e-mail with SNU mail.
+  - User can temporary save their application
+  - Club manager can edit application form of their club only when it's application period
+
+## 6. User Interface Requirements
 
 ![mockup](https://user-images.githubusercontent.com/44594966/66248977-8249cb00-e768-11e9-9f8c-43758f4473a6.jpg)
 
