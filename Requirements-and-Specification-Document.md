@@ -37,7 +37,7 @@ Club 4 U have detail information about SNU clubs, so we can target SNU students.
 
 ### 4. User Stories
 
-1. Sign Up
+## 1. Sign Up
 * Actors
   - All users
 * Precondition
@@ -65,11 +65,120 @@ When user click 'confirm' button
 Then user should see 'Sign up Complete' alert and redirect to main page
 ```
 
+## 2. Log In
+* Actors
+  - All users
+* Precondition
+  - Users who registered Club 4 U and are not logged in
+* Trigger
+  - User clicks on the "Sign In" button
+* Scenario
+  - User fills out "ID", "Password".
+  - User clicks 'Sign In' button. 
+* Exception
+  - User does not fill ID or password
+  - ID and password are not valid
+* Acceptance Test
+```
+Given filled ID and password are not valid
+When user click 'Sign In' button
+Then user should see 'Wrong ID or Password' alert
+
+Given filled ID and password are valid
+When user click 'Sign In' button
+Then user success log in with no alert
+```
+
+## 3. View Club List
+* Actors
+  - Club joiner
+* Precondition
+  - Users should be logged in
+* Trigger
+  - User clicks on the "Main Page" button
+* Scenario
+
+* Exception
+* Acceptance Test
+```
+
+
+```
+
+
+
+## 4. View Detail Club Advertisement
+* Actors
+  - Club joiner
+* Precondition
+  - Club Card exists on main page.
+* Trigger
+  - User clicks specific club card.
+* Scenario
+  - User clicks club card.
+  - Club Detail Modal display title, poster, tag, description, manager name. And there is 'Like button and Apply button, close button.
+* Exception
+* Acceptance Test
+```
+Given user is in Main Page
+when user click Club Card
+Then user should see Modal for corresponding club detail
+
+Given user is watching club detail modal
+When user click 'Like' button
+Then user should see 'Like' button toggled.
+
+Given user is watching club detail modal
+When user click close button
+Then club detail modal closed.
+```
+
+## 4. Apply Club
+* Actors
+  - Club joiner
+* Precondition
+  - Users should be logged in and watching club detail modal
+* Trigger
+  - User clicks 'Apply' button
+* Scenario
+  - User clicks 'Apply' button and redirect to application page.
+  - Page has forms of application which are written by corresponding club manager.
+  - User fills blanks in application and clicks 'Apply' button in application page.
+* Exception
+  - User does not fill all essential blanks and clicks 'Apply' button
+  - User does not fill blanks between minimum length and maximum length and clicks 'Apply' button
+* Acceptance Test
+```
+Given user is watching club detail modal
+When user click 'Apply' button
+Then user should redirect to club application page
+
+Given user is in club application page
+When user click 'Main Page' or 'Board' or 'My Page' button
+Then user should see confirmation pop-up with 'Are you sure? the change will be lost'
+
+Given user are watching confirmation pop-up
+When user accept the confirmation
+Then user should leave application page
+
+Given user are watching confirmation pop-up
+When user dismiss the confirmation
+Then user should stay application page
+
+Given user does not fill all essential blanks
+When user click 'Like' button
+Then user should see alert with information about omitted blanks
+
+Given user does not fill blanks between minimum length and maximum length
+When user click 'Like' button
+Then user should see alert 'You should write in length between <minimum length> and <maximum length>' with information about corresponding blanks
+```
+
+
 
 * future iteration (which will be implemented but not specified yet)
-- User should confirm their e-mail with SNU mail.
-
-
+  - User should confirm their e-mail with SNU mail.
+  - User can temporary save their application 
 
 ### 5. User Interface Requirements
 
