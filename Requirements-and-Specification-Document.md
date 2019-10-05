@@ -45,7 +45,7 @@ Club4U have detail information especially about SNU clubs, so we can target SNU 
   - User clicks on the "Sign Up" button
 * Scenario
   - User fills out "ID", "Password", "Password Confirmation", "E-mail"
-  - User select interest category
+  - User selects interest category
   - User clicks 'confirm' button to complete sign up. Then user can show alert message "Sign up Success"
 * Exception
   - User does not fill all essential blanks and click 'confirm' button
@@ -119,7 +119,7 @@ Then each club card has a name, photo and slogan.
 
 ### 4. View Detail Club Advertisement
 * Actors
-  - Club joiner
+  - Joiners : users who want to join a new club
 * Precondition
   - Club Card exists on main page.
 * Trigger
@@ -145,7 +145,7 @@ Then club detail modal closed.
 
 ### 5. Apply Club
 * Actors
-  - Club joiner
+  - Joiners : users who want to join a new club
 * Precondition
   - User should be logged in and watching club detail modal
 * Trigger
@@ -221,7 +221,7 @@ Then user should see applicant and their application of their club as manager
 
 ### 7. Manage Club Information
 * Actors
-  - Club manager : users who manages a club
+  - Managers : users who manages a club
 * Precondition
   - User should be logged in and have their own club.
   - User is in Manager Tab in My Page.
@@ -254,7 +254,7 @@ Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
 
 ### 8. Manage Club Application form
 * Actors
-  - Club manager : users who manages a club
+  - Managers : users who manages a club
 * Precondition
   - There exists at least one club that the user is managing
 * Trigger
@@ -272,7 +272,7 @@ Then load existing application form
 
 ### 10. Register an existing club
 * Actors
-  - Club manager : users who manages a club
+  - Manager : users who manages a club
 * Precondition
   - User should be logged in, the club must be already exists in real world (not in our service)
 * Trigger
@@ -292,7 +292,7 @@ Then the pop-up is closed and the information of registered club is exists in cl
 
 ### 11. Create new article in Board for new club
 * Actors
-  - Club maker : who want to gather people to make a new club
+  - Makers : users who want to gather people to make a new club
 * Precondition
   - User should be logged in and are in board page
 * Trigger
