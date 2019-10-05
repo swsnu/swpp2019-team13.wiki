@@ -281,11 +281,17 @@ Then load existing application form
   - On the screen, there are an application form of the club, Pass button and Fail button.
   - The application form is identical with which manager set before (in Feature 8).
   - After the user clicks the Pass button or Fail button, the result is reflected to our service and the view pop-up is closed.
+* Exception
+  - The application submitted does not correspond to the application form.
 * Acceptance Test
 ```
 Given at least one application submitted to the club exists
 When the user clicks any button
 Then the pop-up is closed
+
+Given the application submitted does not correspond to the application form
+When the pop-up is opened
+Then the user should see confirmation pop-up with 'Old application: Form does not match.' and the pop-up is closed.
 ```
 
 ### 10. Register an existing club
