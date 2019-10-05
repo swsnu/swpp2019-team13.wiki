@@ -1,4 +1,4 @@
-# **_Club For You_**<br></br> : Requirements and Specification Document
+# **_Club4U (Club For You)_**<br></br> : Requirements and Specification Document
 _10/05/2019, version 1.0_  
 
 ## 1. Project Abstract
