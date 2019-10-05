@@ -270,6 +270,24 @@ When after the application form feature is activated
 Then load existing application form
 ```
 
+### 9. View detailed application
+* Actors
+  - Managers : users who manages a club
+* Precondition
+  - There exists at least one application submitted to the club
+* Trigger
+  -  Detailed application view pop-up is opened by user clicking on application in application list
+* Scenario
+  - On the screen, there are an application form of the club, Pass button and Fail button.
+  - The application form is identical with which manager set before (in Feature 8).
+  - After the user clicks the Pass button or Fail button, the result is reflected to our service and the view pop-up is closed.
+* Acceptance Test
+```
+Given at least one application submitted to the club exists
+When the user clicks any button
+Then the pop-up is closed
+```
+
 ### 10. Register an existing club
 * Actors
   - Manager : users who manages a club
