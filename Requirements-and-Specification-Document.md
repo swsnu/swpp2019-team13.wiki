@@ -272,6 +272,27 @@ When after the application form feature is activated
 Then load existing application form
 ```
 
+### 10. Register an existing club
+* Actors
+  - Club manager : users who manages a club
+* Precondition
+  - the user should be logged in, the club must be already exists in real world (not in our service)
+* Trigger
+  -  the user clicks ‘Register’ button in Club List page
+* Scenario
+  - Register pop-up is opened, In the pop-up, there are input box of title, tag and content. Also there are Confirm button.
+  - The user fills in all inputs.
+  - When the user clicks Confirm button, then the club’s information is registered in our service and the pop-up is closed.
+* Exception
+  - The User does not fill in at least one of the input boxes
+* Acceptance Test
+```
+Given the user fills in all input boxes
+When the user clicks the Confirm button
+Then the pop-up is closed and the information of registered club is exists in club list page.
+```
+
+
 ## 5. Future Iteration
 
 Below are which will be implemented but not specified yet
