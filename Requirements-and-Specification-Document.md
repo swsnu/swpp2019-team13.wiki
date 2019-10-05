@@ -321,7 +321,7 @@ Then page redirect to board page and user should see new article
 
 ## 5. Future Iteration
 
-Below are which will be implemented but not specified yet
+Below are additional features to implement in future iteration:
 
   - User should confirm their e-mail with SNU mail.
   - User can temporary save their application
