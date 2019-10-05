@@ -4,11 +4,8 @@ _09/24/2019, version 1.0_
 
 ### 1. Project Abstract
 
-Club 4 U provides services that make it easy to find clubs and get information from Seoul National University. Basically, all the clubs in SNU are displayed in the form of card with the appropriate tags. In this card, club administrators can write an introduction and application information about the club. Users can see what clubs are in the school and can easily know the information about the clubs by the contents of the card. Each cards have Apply, and Like Button. 'Like' factor is not only an indicator of the popularity of clubs, but also used as a base of recommendation service. Club 4 U provides a recommendation service for all clubs in the SNU by user’s activity records. The recommendation system provides club joiners with opportunities to know new clubs, and opportunities to advertise for club managers.
-Through ‘Apply’ button in card, users can directly fill out an application form on the site.
-'Club Application Integration System' saves applicants the hassle of downloading and completing applications through other sites such as Egloos. And they can also check the competition rate.
-For club makers who wants to gather people who have interest with him/her, Club 4 U provides board for gathering people.
-After providing services based on clubs in Seoul National University, it is possible to expand the scope to academy and small meetings, and then to intercollegiate clubs.
+**Club 4 U** is a club related service where one can find informations about all clubs and apply to them as a club joiner, manage them as a club manager, or even make a new club. **Club 4 U** recommends a proper club for a joiner who looks for a new club and provides him a detailed information about the club. Using **Club 4 U**, a manager can promote their club to the like-minded people with their own desired form of promotion poster and application. For users who want to make a new club, **Club 4 U** provides a board to gather members to join in, and accept them as a new formal club in **Club 4 U** when they reach to their goal.
+After providing services based on clubs in SNU, it is possible to expand the scope to academy and small meetings, and then to intercollegiate clubs.
 
 ### 2. Customer
 
