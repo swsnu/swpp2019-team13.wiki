@@ -143,7 +143,7 @@ When user click close button
 Then club detail modal closed.
 ```
 
-### 4. Apply Club
+### 5. Apply Club
 * Actors
   - Club joiner
 * Precondition
@@ -190,7 +190,7 @@ Then user should see alert 'You should write in length between <minimum length> 
   - User should confirm their e-mail with SNU mail.
   - User can temporary save their application 
 
-### 5. User Interface Requirements
+## 5. User Interface Requirements
 
 ![mockup](https://user-images.githubusercontent.com/44594966/66248977-8249cb00-e768-11e9-9f8c-43758f4473a6.jpg)
 
