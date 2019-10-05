@@ -221,7 +221,7 @@ Then user should see applicant and their application of their club as manager
 
 ### 7. Manage Club Information
 * Actors
-  - Club manager
+  - Club manager : users who manages a club
 * Precondition
   - Users should be logged in and have their own club.
   - Users are in Manager Tab in My Page.
@@ -256,6 +256,24 @@ Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
   - User should confirm their e-mail with SNU mail.
   - User can temporary save their application
   - Club manager can edit application form of their club only when it's application period
+
+### 8. Manage Club Application form
+* Actors
+  - Club manager : users who manages a club
+* Precondition
+  - have at least one club the user is managing
+* Trigger
+  -  User clicks 'the application form setting button' on the application management page.
+* Scenario
+  - The previous application form is displayed on the screen. (Default value when first setting application form)
+  - By pressing the + button, user can add a new item to the application form. The entry is one of [Text, Photo, Voice, Video, File].
+  - User can change the order of each item by dragging and dropping.
+* Acceptance Test
+```
+Given application form of the club exists in database server
+When after the application form feature is activated
+Then load existing application form
+```
 
 ## 5. User Interface Requirements
 
