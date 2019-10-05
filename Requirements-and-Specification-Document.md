@@ -1,14 +1,13 @@
-# **_Club For You_**  
-## Requirements and Specification Document
+# **_Club For You_** Requirements and Specification Document
 _09/24/2019, version 1.0_  
 
-### 1. Project Abstract
+## 1. Project Abstract
 
 **Club 4 U** is a club related service where one can find informations about all clubs and apply to them as a club joiner, manage them as a club manager, or even make a new club. **Club 4 U** recommends a proper club for a joiner who looks for a new club and provides him a detailed information about the club. Using **Club 4 U**, a manager can promote their club to the like-minded people with their own desired form of promotion poster and application. For users who want to make a new club, **Club 4 U** provides a board to gather members to join in, and accept them as a new formal club in **Club 4 U** when they reach to their goal.
 
 After providing services based on clubs in SNU, it is possible to expand the scope to academy and small meetings, and then to intercollegiate clubs.
 
-### 2. Customer
+## 2. Customer
 
 1. Club Managers - who want to advertise their club
 2. Club Joiners - who want to join a club
@@ -18,7 +17,7 @@ After providing services based on clubs in SNU, it is possible to expand the sco
   - Not only for SNU students, but also other university, college students
   - People who wants to join/advertise/make **intercollegiate** clubs, academy, small meeting
 
-### 3. Competitive Landscape
+## 3. Competitive Landscape
 
 1. SNULife PR Board / Everytime
 
@@ -35,9 +34,9 @@ Club 4 U have detail information about SNU clubs, so we can target SNU students.
   - Show Acceptance Rate for each clubs
   - Give Announcement for club maker when target number of joiner gathered.
 
-### 4. User Stories
+## 4. User Stories
 
-## 1. Sign Up
+### 1. Sign Up
 * Actors
   - All users
 * Precondition
@@ -65,7 +64,7 @@ When user click 'confirm' button
 Then user should see 'Sign up Complete' alert and redirect to main page
 ```
 
-## 2. Log In
+### 2. Log In
 * Actors
   - All users
 * Precondition
@@ -89,7 +88,7 @@ When user click 'Sign In' button
 Then user success log in with no alert
 ```
 
-## 3. View Club List
+### 3. View Club List
 * Actors
   - Club joiner
 * Precondition
@@ -107,7 +106,7 @@ Then user success log in with no alert
 
 
 
-## 4. View Detail Club Advertisement
+### 4. View Detail Club Advertisement
 * Actors
   - Club joiner
 * Precondition
@@ -133,7 +132,7 @@ When user click close button
 Then club detail modal closed.
 ```
 
-## 4. Apply Club
+### 4. Apply Club
 * Actors
   - Club joiner
 * Precondition
