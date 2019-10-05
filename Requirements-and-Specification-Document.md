@@ -331,7 +331,7 @@ Below are which will be implemented but not specified yet
 
 ## 6. User Interface Requirements
 
-![mockup](https://user-images.githubusercontent.com/44594966/66248977-8249cb00-e768-11e9-9f8c-43758f4473a6.jpg)
+![mockup](https://user-images.githubusercontent.com/44594966/66251393-a3231800-e78a-11e9-8c8d-5db98daf4b2f.png)
 
 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ  
 *__Document Revision History>__*
