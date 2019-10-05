@@ -3,7 +3,9 @@ _10/05/2019, version 1.0_
 
 ## 1. Project Abstract
 
-**Club 4 U** is a club related service where one can find informations about all clubs and apply to them as a club joiner, manage them as a club manager, or even make a new club. **Club 4 U** recommends a proper club for a joiner who looks for a new club and provides him a detailed information about the club. Using **Club 4 U**, a manager can promote their club to the like-minded people with their own desired form of promotion poster and application. For users who want to make a new club, **Club 4 U** provides a board to gather members to join in, and accept them as a new formal club in **Club 4 U** when they reach to their goal.
+There are many difficulties in applying to a club. Because each club has their own applying procedure, we have to get specific information only by directly contacting to the person related in the club. Similar problems exist on the other side. A club manger does not have a proper integrated platform to promote their club or attract people to their club.
+
+**Club4U** is a club related service where one can find information about all clubs and apply to them as a club joiner, manage them as a club manager, or even make a new club. **Club4U** recommends a proper club for a joiner who looks for a new club and provides him a detailed information about the club. Using **Club4U**, a manager can promote their club to the like-minded people with their own desired form of promotion poster and application. For users who want to make a new club, **Club4U** provides a board to gather members to join in, and accept them as a new formal club in **Club4U** when they reach to their goal.
 
 After providing services based on clubs in SNU, it is possible to expand the scope to academy and small meetings, and then to intercollegiate clubs.
 
