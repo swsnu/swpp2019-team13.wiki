@@ -260,14 +260,20 @@ Then user should see alert 'Saved!' and page redirect Manage Tab in My Page
 * Trigger
   -  User clicks 'the application form setting button' on the application management page.
 * Scenario
-  - The previous application form is displayed on the screen. (Default value when first setting application form)
+  - The application form setting pop-up is opened.
+  - The previous application form is displayed on the pop-up and Save button exists. (Default value when first setting application form)
   - By pressing the + button, user can add a new item to the application form. The entry is one of [Text, Photo, Voice, Video, File].
   - User can change the order of each item by dragging and dropping.
+  - If user clicks Save button, the edited form is saved and the pop-up is closed.
 * Acceptance Test
 ```
-Given application form of the club exists in database server
+Given application form of the club exists
 When after the application form feature is activated
 Then load existing application form
+
+Given edited application form is empty
+When user clicks save button
+Then the user should see alert with 'You must set at least one entry.' and the pop-up remains.
 ```
 
 ### 9. View detailed application
@@ -291,7 +297,7 @@ Then the pop-up is closed
 
 Given the application submitted does not correspond to the application form
 When the pop-up is opened
-Then the user should see confirmation pop-up with 'Old application: Form does not match.' and the pop-up is closed.
+Then the user should see alert pop-up with 'Old application: Form does not match.' and the pop-up is closed.
 ```
 
 ### 10. Register an existing club
@@ -312,6 +318,10 @@ Then the user should see confirmation pop-up with 'Old application: Form does no
 Given the user fills in all input boxes
 When the user clicks the Confirm button
 Then the pop-up is closed and the information of registered club is exists in club list page.
+
+Given user does not fill at least one of input boxes
+When user click 'confirm' button
+Then user should see alert with information about omitted input box
 ```
 
 ### 11. Create new article in Board for new club
