@@ -292,6 +292,34 @@ When the user clicks the Confirm button
 Then the pop-up is closed and the information of registered club is exists in club list page.
 ```
 
+### 11. Create new article in Board for new club
+* Actors
+  - Club maker : who want to gather people to make a new club
+* Precondition
+  - User should be logged in and are in board page
+* Trigger
+  - User clicks ‘create article’ button
+* Scenario
+  - User clicks ‘create article’ button
+  - Page redirect create article page
+  - User fills out title, content, tag, target number of joiner
+  - When user clicks ‘confirm’ button, then page redirect to board page
+* Exception
+  - User does not fill all essential blanks and clicks ‘confirm’ button
+* Acceptance Test
+```
+Given user is in board for new club page
+When user clicks ‘Create Article’ button
+Then page redirect create article page
+
+Given user does not fill all essential blanks
+When user clicks ‘confirm’ button
+Then user should see alert with information about omitted blanks
+
+Given user fills all essential blanks
+When user clicks ‘confirm’ button
+Then page redirect to board page and user should see new article
+```
 
 ## 5. Future Iteration
 
