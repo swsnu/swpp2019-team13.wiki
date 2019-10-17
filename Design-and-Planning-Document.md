@@ -2,15 +2,15 @@
 
 fill content
 
-### 1) MODEL
+## 1) Model
 
 fill content
 
-### 2) VIEW
+## 2) View
 
 fill content
 
-### 3) CONTROLLER
+## 3) Controller
 
 fill content
 
