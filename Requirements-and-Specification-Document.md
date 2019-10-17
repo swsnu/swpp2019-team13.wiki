@@ -1,4 +1,3 @@
-# **_Club4U (Club For You)_**<br></br>Requirements and Specification Document
 ## 1. Project Abstract
 
 There are many difficulties in applying to a club. Because each club has their own applying procedure, we have to get specific information only by directly contacting to the person related in the club. Similar problems exist on the other side. A club manger does not have a proper integrated platform to promote their club or attract people to their club.
