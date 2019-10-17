@@ -1,4 +1,4 @@
-## 1. Project Abstract
+# 1. Project Abstract
 
 There are many difficulties in applying to a club. Because each club has their own applying procedure, we have to get specific information only by directly contacting to the person related in the club. Similar problems exist on the other side. A club manger does not have a proper integrated platform to promote their club or attract people to their club.
 
@@ -6,7 +6,7 @@ There are many difficulties in applying to a club. Because each club has their o
 
 After providing services based on clubs in SNU, it is possible to expand the scope to academy and small meetings, and then to intercollegiate clubs.
 
-## 2. Customer
+# 2. Customer
 
 1. Club Managers - who want to advertise their club
 2. Club Joiners - who want to join a club
@@ -16,7 +16,7 @@ After providing services based on clubs in SNU, it is possible to expand the sco
   - Not only for SNU students, but also other university, college students
   - People who wants to join/advertise/make **intercollegiate** clubs, academy, small meeting
 
-## 3. Competitive Landscape
+# 3. Competitive Landscape
 
 1. SNULife PR Board / Everytime
     - On this bulletin board, you can promote on-campus and off-campus organizations, including clubs and conferences. Club recruitment announcements are also available. However, it is not easy to see those things because it is just an unsorted list of posts and there is no proper classification system between clubs and societies. You have to check the recruitment announcement of the club and learn how to apply only by directly search for a specific club.
@@ -33,7 +33,7 @@ Club4U have detail information especially about SNU clubs, so we can target SNU 
   - Club4U shows Acceptance Rate for each clubs
   - Club4U provides announcement for the club maker when target number of joiner is gathered.
 
-## 4. User Stories
+# 4. User Stories
 
 ### 1. Sign Up
 * Actors
@@ -352,7 +352,7 @@ When user clicks ‘confirm’ button
 Then page redirect to board page and user should see new article
 ```
 
-## 5. Future Iteration
+# 5. Future Iteration
 
 Below are additional features to implement in future iteration:
 
@@ -360,7 +360,7 @@ Below are additional features to implement in future iteration:
   - User can temporary save their application
   - Club manager can edit application form of their club only when it's application period
 
-## 6. User Interface Requirements
+# 6. User Interface Requirements
 
 ![mockup](https://user-images.githubusercontent.com/44594966/66251393-a3231800-e78a-11e9-8c8d-5db98daf4b2f.png)
 
