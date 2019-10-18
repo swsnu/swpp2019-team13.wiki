@@ -62,7 +62,7 @@ fill content
 ## 1) Frontend Design
 
 ### (1) Frontend Components
-![front_component](https://user-images.githubusercontent.com/44594966/67011239-2bf66800-f12a-11e9-866b-351161c34705.png)
+![front_component](https://user-images.githubusercontent.com/44594966/67072817-aeca0200-f1c0-11e9-85a6-7b673012abd6.png)
 
 fill content
 
@@ -88,11 +88,11 @@ fill content
 ### (3) Frontend Relations
 This is relations between components.
 
-![front_component_service](https://user-images.githubusercontent.com/44594966/67011228-28fb7780-f12a-11e9-8c43-659193c9d0bd.png)
+![front_component_service](https://user-images.githubusercontent.com/44594966/67072822-b12c5c00-f1c0-11e9-8c6a-04c9783a1746.png)
 
 This is relations between services and components.
 
-![front_component_relation](https://user-images.githubusercontent.com/44594966/67011234-2a2ca480-f12a-11e9-94a1-535719b3def0.png)
+![front_component_relation](https://user-images.githubusercontent.com/44594966/67072826-b2f61f80-f1c0-11e9-9276-97cdf8c40a7e.png)
 
 ## 2) Backend Design
 
