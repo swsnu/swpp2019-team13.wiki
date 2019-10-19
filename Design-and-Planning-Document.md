@@ -1,6 +1,6 @@
 # 1. System Architecture
 
-![](https://drive.google.com/open?id=1ZFEKzd95dWU-bYiPvn85IeCuVi6_O9yE)
+![system_architecture](https://drive.google.com/open?id=1ZFEKzd95dWU-bYiPvn85IeCuVi6_O9yE)
 
 The above architecture is the entire system represented by MVC model. View is for frontend, and Model is for database of backend, and Controller is responsible for communication of View and Model. User can see frontend, and send some requests. Then, frontend(views) respond to user's actions (of course, some tasks in controller and model may exist.) The detail description of each will be covered below.
 
