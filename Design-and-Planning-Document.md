@@ -110,7 +110,7 @@ fill content
 Frontend and backend will be tested. Frontend is implemented by React, and backend is implemented by Django.
 
 Unit test for react codes is executed by Jest and Enzyme. We will use mocks and spies for test efficiency.
-Unit test for django codes is executed by Python Unit Test. By using django.test.TestCase module, we make fake isolated database for each tests.
+Unit test for django codes is executed by Python Unit Test. By using '''django.test.TestCase''' module, we make fake isolated database for each tests.
 
 We aim to keep coverage above 90% in any case.
 
