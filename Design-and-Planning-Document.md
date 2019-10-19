@@ -102,7 +102,25 @@ fill content
 
 # 3. Implementation Plan
 
-fill content
+| Page       | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
+|------------|----------------------------------|--------------|------------|---------|----------|-----------|
+| All        | Make Header                      | 1            | 1          | 3       | 강호찬   |           |
+| ClubMain   | Display Club Card                | 1            | 1          | 3       | 강호찬   |           |
+| ClubMain   | Display Clubs List By Category   | 1            | 1          | 3       | 강호찬   |           |
+| ClubMain   | Make Club Detail Modal           | 1            | 1          | 3       | 강호찬   |           |
+| ClubMain   | Register Club                    | 1            | 1          | 3       | 강호찬   |           |
+| SomoimMain | Display Somoim Card              | 1            | 1          | 3       | 강호찬   |           |
+| SomoimMain | Display Somoims List By Category | 1            | 1          | 3       | 강호찬   |           |
+| SomoimMain | Make Somoim Detail Modal         | 1            | 1          | 3       | 강호찬   |           |
+| SomoimMain | Create Somoim                    | 1            | 1          | 3       | 강호찬   |           |
+| All        | Make New Account                 | 1            | 1          | 3       | 강호찬   |           |
+| All        | Close Account                    | 1            | 1          | 3       | 강호찬   |           |
+| All        | Log in                           | 1            | 1          | 3       | 강호찬   |           |
+| All        | Log out                          | 1            | 1          | 3       | 강호찬   |           |
+| ClubMain   | Display Recommended Clubs        | 1            | 1          | 4       | 강호찬   |           |
+| SomoimMain | Display Recommended Clubs        | 1            | 1          | 4       | 강호찬   |           |
+|            | Make Recommended Clubs List      | 4            | 2          | 4       | 강호찬   |           |
+|            | Make Recommended Somoims List    | 4            | 2          | 4       | 강호찬   |           |
 
 # 4. Testing Plan
 
