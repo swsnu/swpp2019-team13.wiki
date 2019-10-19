@@ -2,7 +2,7 @@
 
 ![system_architecture](https://user-images.githubusercontent.com/40143716/67138647-9e2d9080-f281-11e9-9ae7-4582930877f3.png)
 
-The above architecture is the entire system represented by MVC model. View is for frontend, and Model is for database of backend, and Controller is responsible for communication of View and Model. User can see frontend, and send some requests. Then, frontend(views) respond to user's actions (of course, some tasks in controller and model may exist.) The detail description of each will be covered below.
+The above architecture is the entire system represented by MVC model. View is for frontend, and Model is for database of backend, and Controller is responsible for communication of View and Model. User can see Views, and do some actions by clicking or typing. Then, Views respond to user's actions by rendering updated components (of course, some tasks in controller and model may exist.) Controller make communication between View and Model. By using axios, data is transferred between View and Model on REST Api system. The detail description of each will be covered below.
 
 ## 1) Model
 
