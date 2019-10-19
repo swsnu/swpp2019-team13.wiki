@@ -10,7 +10,9 @@ The detail description of each will be covered below.
 
 ## 1) Model
 
-Below are our model's relational schema diagram. Our backend server - implemented in Django - receives RESTapi requests from the controller, handles the DB that has this schema, and finally responds with appropriate http resopnse.
+Below are our model's relational schema diagram. Our backend server - implemented in Django - receives REST api requests from the controller, handles the DB that has this schema, and finally responds with appropriate http resopnse.
+
+![model](https://user-images.githubusercontent.com/44594966/67139146-ad174180-f287-11e9-9d28-9f4bfc2afefd.png)
 
 ## 2) View
 This is user interface for view design.
