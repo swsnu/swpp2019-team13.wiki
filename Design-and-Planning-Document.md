@@ -249,3 +249,7 @@ Frontend and backend will be tested. Frontend is implemented by React, and backe
 - Unit test for django codes is executed by Python Unit Test. By using ```django.test.TestCase``` module, we make fake isolated database for each tests.
 
 We aim to keep coverage above 90% in any case.
+
+ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ  
+*__Document Revision History>__*
+* _Rev. 1.0 ㅡ 2019-10-19 ㅡ initial version_
