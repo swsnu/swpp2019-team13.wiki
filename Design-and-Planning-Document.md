@@ -98,7 +98,24 @@ This is relations between services and components.
 
 ## 2) Backend Design
 
-fill content
+| Model | API          | GET | POST | PUT | DELETE | PATCH |
+|-------|--------------|-----|------|-----|--------|-------|
+| User  | /user/sign_up | x | register a new user | x | x | x |
+|       | /user/log_in  | x | set a user's status to logged-in | x | x | x |
+|       | /user/log_out | x | set a user's status to logged-out | x | x | x |
+| Club  | /club/:id     | get a specific club's information | x | x | x | x |
+|       | /club/list     | get all club's information | x | x | x | x |
+|       | /club/like     | x | x | toggle user's like status for a club | x | x |
+|       | /club/apply     | x | store user's application information for a club | x | x | x |
+|       | /club/register  | x | store new club's registration information | x | x | x |
+| Somoim | /somoim/:id     | get a specific somoim's information | x | x | x | x |
+|       | /somoim/list     | get all somoim's information | x | x | x | x |
+|       | /somoim/like     | x | x | toggle user's like status for a somoim | x | x |
+|       | /somoim/join     | x | store user's join information for a somoim | x | x | x |
+|       | /somoim/create  | x | store new somoim's article | x | x | x |
+| Category| /category/list     | get all category's information | x | x | x | x |
+| Department| /department/list     | get all department's information | x | x | x | x |
+| Major| /major/list     | get all major's information | x | x | x | x |
 
 # 3. Implementation Plan
 
