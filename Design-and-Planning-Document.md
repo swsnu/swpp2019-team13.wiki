@@ -98,8 +98,8 @@ This is relations between services and components.
 
 ## 2) Backend Design
 
-| Model | API          | GET | POST | PUT | DELETE | PATCH |
-|-------|--------------|-----|------|-----|--------|-------|
+| Model | API | GET | POST | PUT | DELETE | PATCH |
+|-------|--------------|----------------|----------------|----------------|----------------|----------------|
 | User  | /user/sign_up | x | register a new user | x | x | x |
 |       | /user/log_in  | x | set a user's status to logged-in | x | x | x |
 |       | /user/log_out | x | set a user's status to logged-out | x | x | x |
