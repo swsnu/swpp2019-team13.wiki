@@ -6,7 +6,7 @@ The above architecture is the entire system represented by MVC model. View is fo
 
 ## 1) Model
 
-fill content
+Below are our model's relational schema diagram. Our backend server - implemented in Django - receives RESTapi requests from the controller, handles the DB that has this schema, and finally responds with appropriate http resopnse.
 
 ## 2) View
 ![front_view](https://user-images.githubusercontent.com/44594966/67011162-010c1400-f12a-11e9-8a90-62fbe1b935d9.png)
