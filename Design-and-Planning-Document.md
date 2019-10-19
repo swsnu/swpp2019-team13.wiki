@@ -189,7 +189,7 @@ This is relations between components.
 
 ![front_component_service](https://user-images.githubusercontent.com/44594966/67072822-b12c5c00-f1c0-11e9-8c6a-04c9783a1746.png)
 
-This is relations between services and components.
+This is relations between reducers and components.
 
 ![front_component_relation](https://user-images.githubusercontent.com/44594966/67072826-b2f61f80-f1c0-11e9-9276-97cdf8c40a7e.png)
 
@@ -222,23 +222,23 @@ Features that must be implemented are separated in a few of main categories (e.g
 
 | Page        | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |-------------|----------------------------------|--------------|------------|---------|----------|-----------|
-| All         | Make Header                      | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Club Card                | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Clubs List By Category   | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Make Club Detail Modal           | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Register Club                    | 1            | 1          | 3       | 강호찬   |           |
-| Somoim Main | Display Somoim Card              | 1            | 1          | 3       | 강호찬   |           |
-| Somoim Main | Display Somoims List By Category | 1            | 1          | 3       | 강호찬   |           |
-| Somoim Main | Make Somoim Detail Modal         | 1            | 1          | 3       | 강호찬   |           |
-| Somoim Main | Create Somoim                    | 1            | 1          | 3       | 강호찬   |           |
-| All         | Make New Account                 | 1            | 1          | 3       | 강호찬   |           |
+| All         | Make Header                      | 2            | 1          | 3       | 강호찬   |           |
+| Club Main   | Display Club Card                | 1            | 1          | 3       | 김도현   |           |
+| Club Main   | Display Clubs List By Category   | 1            | 1          | 3       | 김도현   |           |
+| Club Main   | Make Club Detail Modal           | 1            | 1          | 3       | 김도현   |           |
+| Club Main   | Register Club                    | 2            | 1          | 3       | 한종우   |           |
+| Somoim Main | Display Somoim Card              | 1            | 1          | 3       | 김지훈   |           |
+| Somoim Main | Display Somoims List By Category | 1            | 1          | 3       | 김지훈   |           |
+| Somoim Main | Make Somoim Detail Modal         | 2            | 1          | 3       | 김지훈   |           |
+| Somoim Main | Create Somoim                    | 2            | 1          | 3       | 한종우   |           |
+| All         | Make New Account                 | 2            | 1          | 3       | 강호찬   |           |
 | All         | Close Account                    | 1            | 1          | 3       | 강호찬   |           |
-| All         | Log in                           | 1            | 1          | 3       | 강호찬   |           |
-| All         | Log out                          | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Recommended Clubs        | 1            | 1          | 4       | 강호찬   |           |
-| Somoim Main | Display Recommended Clubs        | 1            | 1          | 4       | 강호찬   |           |
-|             | Make Recommended Clubs List      | 4            | 2          | 4       | 강호찬   |           |
-|             | Make Recommended Somoims List    | 4            | 2          | 4       | 강호찬   |           |
+| All         | Log in                           | 2            | 1          | 3       | 강호찬   |           |
+| All         | Log out                          | 2            | 1          | 3       | 강호찬   |           |
+| Club Main   | Display Recommended Clubs        | 1            | 1          | 4       |    |           |
+| Somoim Main | Display Recommended Somoims      | 1            | 1          | 4       |    |           |
+| Club Main   | Make Recommended Clubs List      | 4            | 2          | 4       |    |           |
+| Somoim Main | Make Recommended Somoims List    | 4            | 2          | 4       |    |           |
 
 # 4. Testing Plan
 
