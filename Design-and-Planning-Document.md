@@ -92,17 +92,95 @@ This is frontend containers, components, and reducers. There are attributes and 
     - performed when user click SomoimCreateButton
     - navigate to SomoimCreate component
 
-- Components
-1) fill name <br></br>
-fill content
-2) fill name <br></br>
-fill content
+#### Components
+1) Header
+* Not Logged In state
+  - onClickSignInButton()
+    - try sign in with given username and password. After validation, render Logged In state.
+    - internal interface : user - sign_in
+  - onClickSignUpButton()
+    - navigate to SignUp component
+  - onClickMainPageButton()
+    - redirect to ClubMain page
+  - onClickSomoimButton()
+    - redirect to SomoimMain page
+* Logged In state
+  - onClickSignOutButton()
+    - sign out and render Not Logged In state
+    - internal interface : user - sign_out
+  - onClickMainPageButton()
+    - redirect to ClubMain page
+  - onClickSomoimButton()
+    - redirect to SomoimMain page
 
-- Reducer
-1) fill name <br></br>
-fill content
-2) fill name <br></br>
-fill content
+2) SignUp
+  - onClickConfirmButton()
+    - post new login information in backend, and redirect to ClubMain
+    - internal interface : user - sign_up
+
+3) ClubCard
+  - onClickCard()
+    - pop up ClubDetail Modal
+    - internal interface : club - get_club_by_id
+
+4) ClubDetail
+  - onClickLikeButton()
+    - increase Like quantity in ClubCard and ClubDetail
+    - Like button will toggled into 'Unlike'
+  - onClickApplyButton()
+    - update all backends related to applying club and close modal
+
+5) ClubRegister
+  - onClickUploadPicture()
+    - upload Authorization picture with Filesystem API
+  - onClickRegisterButton()
+    - user can see alert message 'Register Success. Administer will examine and post your club'.
+    - close modal
+    - internal interface : club - post_club
+
+6) SomoimCard
+  - onClickCard()
+    - pop up SomoimDetail Modal
+    - internal interface : somoim - get_somoim_by_id
+
+7) SomoimDetail
+  - onClickLikeButton()
+    - increase Like quantity in SomoimCard and SomoimDetail
+    - Like button will toggled into 'Unlike'
+  - onClickJoinButton()
+    - update all backends related to joining somoim and close modal
+    - increase number of joiner in SomoimCard and SomoimDetail
+
+8) SomoimCreate
+  - onClickConfirmButton()
+    - create new somoim and close modal
+    - user can see SomoimCard and SomoimDetail in SomoimMain page
+    - internal interface : somoim - post_somoim
+
+#### Reducers
+1) club
+  - get_club_list
+    - return all club informations by list
+  - get_club_by_id
+    - return club information with specific id
+  - post_club
+    - post new club into backend
+2) somoim
+  - get_somoim_list
+    - return all somoim informations by list
+  - get_somoim_by_id
+    - return somoim information with specific id
+  - post_somoim
+    - post new somoim into backend
+3) user
+  - sign_in
+    - update login state from false to true
+  - sign_out
+    - update login state from true to false
+  - sign_up
+    - add new user’s information
+  - get_user_by_id
+    - return user’s information with specific id
 
 ### (3) Frontend Relations
 This is relations between components.
