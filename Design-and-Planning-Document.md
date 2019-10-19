@@ -11,6 +11,8 @@ The detail description of each will be covered below.
 Below are our model's relational schema diagram. Our backend server - implemented in Django - receives RESTapi requests from the controller, handles the DB that has this schema, and finally responds with appropriate http resopnse.
 
 ## 2) View
+This is user interface for view design.
+
 ![front_view](https://user-images.githubusercontent.com/44594966/67011162-010c1400-f12a-11e9-8a90-62fbe1b935d9.png)
 
 1. Header
@@ -66,18 +68,29 @@ Controller in our system is axios libary that sends REST requests to the Model s
 ## 1) Frontend Design
 
 ### (1) Frontend Components
+This is frontend containers, components, and reducers. There are attributes and methods in each box.
+
 ![front_component](https://user-images.githubusercontent.com/44594966/67072817-aeca0200-f1c0-11e9-85a6-7b673012abd6.png)
 
-fill content
-
 ### (2) Frontend Algorithms
-- Components
-1) fill name <br></br>
-fill content
-2) fill name <br></br>
-fill content
+#### Containers
+1) ClubMain
+  - getClubList()
+    - fetch all club list to display RecommendClub and AllClub
+    - internal interface : club - get_club_list
+  - onClickClubRegisterButton()
+    - performed when user click ClubRegisterButton
+    - navigate to ClubRegister component
 
-- Containers
+2) SomoimMain
+  - getSomoimList()
+    - fetch all somoim list to display RecommendSomoim and AllSomoim
+    - internal interface : somoim - get_somoim_list
+  - onClickSomiomCreateButton()
+    - performed when user click SomoimCreateButton
+    - navigate to SomoimCreate component
+
+- Components
 1) fill name <br></br>
 fill content
 2) fill name <br></br>
