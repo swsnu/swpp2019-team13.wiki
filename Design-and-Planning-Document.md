@@ -98,6 +98,8 @@ This is relations between services and components.
 
 ## 2) Backend Design
 
+Below are API endpoints for our application:
+
 | Model      | API              | GET            | POST           | PUT            | DELETE         | PATCH          |
 |------------|------------------|----------------|----------------|----------------|----------------|----------------|
 | User       | /user/sign_up    | x | register a new user | x | x | x |
