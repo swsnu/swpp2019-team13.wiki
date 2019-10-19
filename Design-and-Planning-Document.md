@@ -218,7 +218,7 @@ Below are API endpoints for our application:
 
 # 3. Implementation Plan
 
-Features that must be implemented are separated in a few of main categories (for now, Club / Somoim / MyPage). Each of our team member will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint, since we want to make our all team members to deeply understand our overall implementation and the system architecture.
+Features that must be implemented are separated in a few of main categories (e.g, Club / Somoim / MyPage / ML feature / ...). Each of our team member will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint, since we want to make our all team members to deeply understand our overall implementation and the system architecture.
 
 | Page        | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |-------------|----------------------------------|--------------|------------|---------|----------|-----------|
