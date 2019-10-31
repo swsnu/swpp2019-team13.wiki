@@ -1,12 +1,12 @@
 ### 구현한 기능
 1. 전체 구성
-  - Club, Somoim 페이지 / 두 항목 구분에 대한 설명
+* Club, Somoim 페이지 / 두 항목 구분에 대한 설명
 
 2. 동아리 관련
-  - ClubCard을 누르면 ClubDetail Modal 띄우기
-  - Like 버튼을 누르면 ClubCard, ClubDetail 내 Like 수 증가
-  - Like 버튼을 누르면 My Page에서 해당 클럽 표시
-  - Apply 버튼을 누르면 My Page에서 해당 클럽 표시
+* ClubCard을 누르면 ClubDetail Modal 띄우기
+* Like 버튼을 누르면 ClubCard, ClubDetail 내 Like 수 증가
+* Like 버튼을 누르면 My Page에서 해당 클럽 표시
+* Apply 버튼을 누르면 My Page에서 해당 클럽 표시
 
 3. 소모임 관련
   - SomoimCard를 누르면 SomoimDetail Modal 띄우기
