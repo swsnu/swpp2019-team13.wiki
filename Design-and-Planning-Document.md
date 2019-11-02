@@ -232,7 +232,6 @@ Features that must be implemented are separated in a few of main categories (e.g
 | Somoim Main | Make Somoim Detail Modal         | 1            | 1          | 3       | 김지훈   |           |
 | Somoim Main | Create Somoim                    | 2            | 1          | 3       | 한종우   |           |
 | All         | Make New Account                 | 2            | 1          | 3       | 강호찬   |           |
-| All         | Close Account                    | 1            | 1          | 3       | 강호찬   |           |
 | All         | Log in                           | 2            | 1          | 3       | 강호찬   |           |
 | All         | Log out                          | 2            | 1          | 3       | 강호찬   |           |
 | Club Main   | Display Recommended Clubs        | 1            | 1          | 4       |    |           |
