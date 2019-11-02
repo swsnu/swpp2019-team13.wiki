@@ -367,3 +367,4 @@ Below are additional features to implement in future iteration:
 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ  
 *__Document Revision History>__*
 * _Rev. 1.0 ㅡ 2019-10-05 ㅡ initial version_
+* _Rev. 1.1 ㅡ 2019-11-02 ㅡ modified in sprint3_
