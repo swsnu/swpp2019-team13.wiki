@@ -20,12 +20,12 @@ This is user interface for view design.
 ![front_view](https://user-images.githubusercontent.com/44594966/67011162-010c1400-f12a-11e9-8a90-62fbe1b935d9.png)
 
 1. Header
-- Display ‘Club’ button, ‘Somoim’ button, and Login feature.
+- Display ‘Club’ button, ‘Somoim’ button, and User related feature.
 - If a user clicks ‘Club’ button, navigate to Club Main Page (page 2).
 - If the user clicks ‘Somoim’ button, navigate to Somoim Main Page (page 5).
-- If the user clicks ‘Sign In’ button, user can sign in.
+- If the user clicks ‘Sign In’ button, user can see login modal.
 - If the user clicks ‘Sign Out’ button, user can sign out.
-- If the user clicks ‘Sign Up’ button, Sign Up Modal (modal 5) appears.
+- If the user clicks ‘Sign Up’ button, go to sign up page.
 - Every Page have header on top.
 
 2. Club Main Page (/club)
@@ -58,10 +58,15 @@ This is user interface for view design.
 - If the user check qualification checkbox, user can set qualification of somoim.
 - If the user clicks ‘Confirm’ button, closes modal.
 
-8. Sign Up Modal
+8. Sign Up Page
 - Let a user create a new account.
 - User should check at least interest in interest checkbox.
-- If the user clicks ‘Sign up’ button, closes modal.
+- If the user clicks ‘Sign up’ button, go to club main page.
+
+9. Login Modal
+- Let a user sign in.
+- User should type one's email and password.
+- If the user clicks 'Login' button, closes modal.
 
 ## 3) Controller
 
@@ -98,8 +103,7 @@ This is frontend containers, components, and reducers. There are attributes and 
 1) Header
 * Not Logged In state
   - onClickSignInButton()
-    - try sign in with given username and password. After validation, render Logged In state.
-    - internal interface : user - sign_in
+    - pop up Login Modal
   - onClickSignUpButton()
     - navigate to SignUp component
   - onClickMainPageButton()
@@ -158,6 +162,11 @@ This is frontend containers, components, and reducers. There are attributes and 
     - create new somoim and close modal
     - user can see SomoimCard and SomoimDetail in SomoimMain page
     - internal interface : somoim - post_somoim
+
+9) Login
+  - onClickLoginButton()
+    - try sign in with given username and password. After validation, render Logged In state.
+    - internal interface : user - sign_in
 
 #### Reducers
 1) club
@@ -222,7 +231,7 @@ Features that must be implemented are separated in a few of main categories (e.g
 
 | Page        | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |-------------|----------------------------------|--------------|------------|---------|----------|-----------|
-| All         | Make Header                      | 2            | 1          | 3       | 강호찬   |           |
+| All         | Make Header                      | 1            | 1          | 3       | 강호찬   |           |
 | Club Main   | Display Club Card                | 1            | 1          | 3       | 김도현   |           |
 | Club Main   | Display Clubs List By Category   | 1            | 1          | 3       | 김도현   |           |
 | Club Main   | Make Club Detail Modal           | 1            | 1          | 3       | 김도현   |           |
@@ -231,13 +240,13 @@ Features that must be implemented are separated in a few of main categories (e.g
 | Somoim Main | Display Somoims List By Category | 1            | 1          | 3       | 김지훈   |           |
 | Somoim Main | Make Somoim Detail Modal         | 1            | 1          | 3       | 김지훈   |           |
 | Somoim Main | Create Somoim                    | 2            | 1          | 3       | 한종우   |           |
-| All         | Make New Account                 | 2            | 1          | 3       | 강호찬   |           |
-| All         | Log in                           | 2            | 1          | 3       | 강호찬   |           |
-| All         | Log out                          | 2            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Recommended Clubs        | 1            | 1          | 4       |    |           |
-| Somoim Main | Display Recommended Somoims      | 1            | 1          | 4       |    |           |
-| Club Main   | Make Recommended Clubs List      | 4            | 2          | 4       |    |           |
-| Somoim Main | Make Recommended Somoims List    | 4            | 2          | 4       |    |           |
+| All         | Make New Account                 | 1            | 1          | 3       | 강호찬   |           |
+| All         | Log in                           | 1            | 1          | 3       | 강호찬   |           |
+| All         | Log out                          | 1            | 1          | 3       | 강호찬   |           |
+| Club Main   | Display Recommended Clubs        | 1            | 1          | 5       |    |           |
+| Somoim Main | Display Recommended Somoims      | 1            | 1          | 5       |    |           |
+| Club Main   | Make Recommended Clubs List      | 4            | 2          | 5       |    |           |
+| Somoim Main | Make Recommended Somoims List    | 4            | 2          | 5       |    |           |
 
 # 4. Testing Plan
 
@@ -252,3 +261,4 @@ We aim to keep coverage above 90% in any case.
 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ  
 *__Document Revision History>__*
 * _Rev. 1.0 ㅡ 2019-10-19 ㅡ initial version_
+* _Rev. 1.1 ㅡ 2019-11-02 ㅡ modified in sprint3_
