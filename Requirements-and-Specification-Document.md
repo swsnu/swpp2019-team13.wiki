@@ -43,7 +43,7 @@ Club4U have detail information especially about SNU clubs, so we can target SNU 
 * Trigger
   - User clicks on the "Sign Up" button
 * Scenario
-  - User fills out "ID", "Password", "Password Confirmation", "E-mail"
+  - User fills out "Username", "E-mail", "Password", "Password Confirmation", "Department", "Major", "Grade", "Available Semester"
   - User selects interest category
   - User clicks 'confirm' button to complete sign up. Then user can show alert message "Sign up Success"
 * Exception
@@ -55,8 +55,8 @@ When user click 'Sign up' button
 Then user should redirect to sign up page
 
 Given user does not fill all essential blanks
-When user click 'confirm' button
-Then user should see alert with information about omitted blanks 
+When user try to click 'confirm' button
+Then the button is not working
 
 Given user fill all essential blanks
 When user click 'confirm' button
@@ -80,7 +80,7 @@ Then user should see 'Sign up Complete' alert and redirect to main page
 ```
 Given filled ID and password are not valid
 When user click 'Sign In' button
-Then user should see 'Wrong ID or Password' alert
+Then user should see 'Wrong ID or Password' massage
 
 Given filled ID and password are valid
 When user click 'Sign In' button
