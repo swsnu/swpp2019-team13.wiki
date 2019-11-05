@@ -17,7 +17,7 @@ Below are our model's relational schema diagram. Our backend server - implemente
 ## 2) View
 This is user interface for view design.
 
-![front_view](https://user-images.githubusercontent.com/44594966/67011162-010c1400-f12a-11e9-8a90-62fbe1b935d9.png)
+![view-Sprint 4](https://user-images.githubusercontent.com/44594966/68221569-f78d1200-002c-11ea-9685-28f84e963767.png)
 
 1. Header
 - Display ‘Club’ button, ‘Somoim’ button, and User related feature.
@@ -262,3 +262,4 @@ We aim to keep coverage above 90% in any case.
 *__Document Revision History>__*
 * _Rev. 1.0 ㅡ 2019-10-19 ㅡ initial version_
 * _Rev. 1.1 ㅡ 2019-11-02 ㅡ modified in sprint3_
+* _Rev. 1.11 ㅡ 2019-11-06 ㅡ view design updated in sprint4_
