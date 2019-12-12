@@ -319,6 +319,23 @@ This is frontend containers, components, and reducers. There are attributes and 
   - addSomoimHitCount
     - update somoim's hit count
 
+4) category
+  - getCategoryList
+    - return all categories
+
+5) category
+  - getTagList
+    - return all tags
+  - getExtractedTag
+    - return tags that extracted
+
+6) dept
+  - getDeptList
+    - return all departments
+
+7) major
+  - getMajorList
+    - return all majors
 
 ### (3) Frontend Relations
 This is relations between components.
