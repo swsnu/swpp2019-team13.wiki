@@ -266,24 +266,31 @@ Below are API endpoints for our application:
 
 Features that must be implemented are separated in a few of main categories (e.g, Club / Somoim / MyPage / ML feature / ...). Each of our team member will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint, since we want to make our all team members to deeply understand our overall implementation and the system architecture.
 
-| Page        | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
+| Feature     | Tasks                            | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |-------------|----------------------------------|--------------|------------|---------|----------|-----------|
-| All         | Make Header                      | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Club Card                | 1            | 1          | 3       | 김도현   |           |
-| Club Main   | Display Clubs List By Category   | 1            | 1          | 3       | 김도현   |           |
-| Club Main   | Make Club Detail Modal           | 1            | 1          | 3       | 김도현   |           |
-| Club Main   | Register Club                    | 2            | 1          | 3       | 한종우   |           |
-| Somoim Main | Display Somoim Card              | 1            | 1          | 3       | 김지훈   |           |
-| Somoim Main | Display Somoims List By Category | 1            | 1          | 3       | 김지훈   |           |
-| Somoim Main | Make Somoim Detail Modal         | 1            | 1          | 3       | 김지훈   |           |
-| Somoim Main | Create Somoim                    | 2            | 1          | 3       | 한종우   |           |
-| All         | Make New Account                 | 1            | 1          | 3       | 강호찬   |           |
-| All         | Log in                           | 1            | 1          | 3       | 강호찬   |           |
-| All         | Log out                          | 1            | 1          | 3       | 강호찬   |           |
-| Club Main   | Display Recommended Clubs        | 1            | 1          | 5       |    |           |
-| Somoim Main | Display Recommended Somoims      | 1            | 1          | 5       |    |           |
-| Club Main   | Make Recommended Clubs List      | 4            | 2          | 5       |    |           |
-| Somoim Main | Make Recommended Somoims List    | 4            | 2          | 5       |    |           |
+| Header      | Make Header                      | 1            | 1          | 3       | 강호찬   |           |
+| Header   | Implement Account related functions | 1            | 1          | 3       | 강호찬   |           |
+| Club   | Display Club Card                | 1            | 1          | 3       | 김도현   |           |
+| Club    | Make Club Detail Modal           | 1            | 1          | 3       | 김도현   |           |
+| Club    | Register Club                    | 2            | 1          | 3       | 한종우   |           |
+| Somoim  | Display Somoim Card              | 1            | 1          | 3       | 김지훈   |           |
+| Somoim  | Make Somoim Detail Modal         | 1            | 1          | 3       | 김지훈   |           |
+| Somoim  | Create Somoim                    | 2            | 1          | 3       | 한종우   |           |
+| (Setting) | Make backend skeleton code   | 2  | 1 | 4  | 한종우 | MySQL |
+| Club, Somoim | Connect Club, Somoim main page with backend   | 2  | 1 | 4  | 김도현 |  |
+| Club, Somoim | Connect Club, Somoim detail modal with backend   | 2  | 1 | 4  | 강호찬 |  |
+| MyPage | Make MyPage and all tabs of it   | 2  | 1 | 4  | 김지훈 |  |
+| Tag | Extract tag from club description    | 3  | 1 | 5  | 김도현 | KR-wordrank |
+| Tag | Add tag when edit club info/create somoim   | 1  | 1 | 5  | 한종우 |  |
+| Manage | Make Club Manage page  | 2  | 1 | 5  | 한종우 |  |
+| (Refactoring) | Refactoring frontend codes for better layout and design | 2  | 1 | 5  | 강호찬 |  |
+| Recommendation | Recommend club/somoim by user’s interest  | 1  | 1 | 5  | 김지훈 |  |
+| Application | Implement all features related to Application | 3  | 1 | 5  | 김지훈 |  |
+| Tag | Extract tag from poster image | 3  | 1 | 6  | 김도현 | Computer vision API |
+| Recommendation | Revise recommendation algorithm | 3  | 1 | 6  | 강호찬 | collaborate filter |
+| (Optimizing) | Optimize backend code mainly by caching | 2  | 1 | 6  | 김지훈 | Redis |
+| (Making Data) | Prepare demo-data for final poster session | 2  | 1 | 6  | 한종우 |  |
+
 
 # 4. Testing Plan
 
