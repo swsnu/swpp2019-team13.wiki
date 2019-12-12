@@ -22,8 +22,9 @@ This is user interface for view design.
 
 1. Header
 - Display ‘Club’ button, ‘Somoim’ button, and User related feature.
-- If a user clicks ‘Club’ button, navigate to Club Main Page (page 2).
-- If the user clicks ‘Somoim’ button, navigate to Somoim Main Page (page 5).
+- If a user clicks ‘Club’ button, navigate to Club Main Page.
+- If the user clicks ‘Somoim’ button, navigate to Somoim Main Page.
+- If the user clicks ‘MyPage’ button, navigate to MyPage.
 - If the user clicks ‘Sign In’ button, user can see login modal.
 - If the user clicks ‘Sign Out’ button, user can sign out.
 - If the user clicks ‘Sign Up’ button, go to sign up page.
@@ -31,11 +32,12 @@ This is user interface for view design.
 
 2. Club Main Page (/club)
 - Display card list of recommend clubs, and card list of clubs filtered by 7 categories.
+- Has Club Search bar on top. User can search for any clubs existing.
 - If a user clicks club card, corresponding Club Detail Modal (modal 3) appears.
 - If the user clicks ‘I can’t find my club’ link, Club Register Modal (modal 5) appears.
 
 3. Club Detail Modal
-- Show name, poster, tag, and description about club
+- Show name, poster, tag, description, and all other informations about club.
 - If a user clicks ‘Like’ button, increases like number.
 - If the user clicks ‘Apply’ button, user can apply club.
 
@@ -46,25 +48,49 @@ This is user interface for view design.
 
 5. Somoim Main Page (/somoim)
 - Display card list of recommend somoims, and card list of somoims filtered by 7 categories.
+- Has Somoim search bar on top. User can search for any somoims existing.
 - If a user clicks somoim card, corresponding Somoim Detail Modal (modal 6) appears.
 - If the user clicks ‘+’ button, Somoim Create Modal (modal 7) appears.
 
 6. Somoim Detail Modal
-- Show name, graph of join status, tag, and description about somoim
+- Show name, graph of join status, tag, and description about somoim.
 - If a user clicks ‘Like’ button, increases like number.
-- If the user clicks ‘Join’ button, user can join somoim and join number increases.
+- If the user clicks ‘Join’ button, user 
+    - (same for somoim)can join somoim and join number increases.
 
 7. Somoim Create Modal
 - Let a user create a new somoim.
 - If the user check qualification checkbox, user can set qualification of somoim.
 - If the user clicks ‘Confirm’ button, closes modal.
 
-8. Sign Up Page
+8. MyPage
+- Has 7 tabs: 1 for User's information, 3 for Club and Somoim each.
+- Can check and modify
+    - user's information on 'MyInfo' tab.
+    - user's managing clubs on 'Manage Club' tab.
+      - Redirect to 'Club Manage Page' by clicking the 'Unlike' button.
+    - user's liking clubs on 'Like Club' tab.
+      - Can unlike each club by clicking the 'Unlike' button.
+    - user's applying clubs on 'Apply Club' tab. 
+      - Can modify application by clicking the 'modify' button.
+    - (above 3 are same for somoim except application related things)
+
+9. Club Manage Page
+- Has 3 tabs: Club information tab, Application form tab, Applicant list tab.
+- Club information tab:
+  - Can check and modify club's information which is showed in ClubDetail and ClubCard.
+- Application form tab:
+  - Can check and modify club's own application form.
+  - Manager can freely add various type's of new forms and change their order by dragging.
+- Applicant list tab:
+  - Can check applicant for the club and view their application.
+
+10. Sign Up Page
 - Let a user create a new account.
 - User should check at least interest in interest checkbox.
 - If the user clicks ‘Sign up’ button, go to club main page.
 
-9. Login Modal
+11. Login Modal
 - Let a user sign in.
 - User should type one's email and password.
 - If the user clicks 'Login' button, closes modal.
