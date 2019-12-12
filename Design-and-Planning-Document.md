@@ -235,22 +235,32 @@ Below are API endpoints for our application:
 
 | Model      | API              | GET            | POST           | PUT            | DELETE         | PATCH          |
 |------------|------------------|----------------|----------------|----------------|----------------|----------------|
-| User       | /user/sign_up    | x | register a new user | x | x | x |
-|            | /user/log_in     | x | set a user's status to logged-in | x | x | x |
-|            | /user/log_out    | x | set a user's status to logged-out | x | x | x |
-| Club       | /club/:id        | get a specific club's information | x | x | x | x |
-|            | /club/list       | get all club's information | x | x | x | x |
-|            | /club/like       | x | x | toggle user's like status for a club | x | x |
-|            | /club/apply      | x | store user's application information for a club | x | x | x |
-|            | /club/register   | x | store new club's registration information | x | x | x |
-| Somoim     | /somoim/:id      | get a specific somoim's information | x | x | x | x |
-|            | /somoim/list     | get all somoim's information | x | x | x | x |
-|            | /somoim/like     | x | x | toggle user's like status for a somoim | x | x |
-|            | /somoim/join     | x | store user's join information for a somoim | x | x | x |
-|            | /somoim/create   | x | store new somoim's article | x | x | x |
-| Category   | /category/list   | get all category's information | x | x | x | x |
-| Department | /department/list | get all department's information | x | x | x | x |
-| Major      | /major/list      | get all major's information | x | x | x | x |
+| User       | /user/signup/    | x | register a new user | x | x | x |
+|            | /user/signin/     | x | set a user's status to logged-in | x | x | x |
+|            | /user/signout/    | x | set a user's status to logged-out | x | x | x |
+|            | /user/logininfo/    | get a user's log-in status | x | x | x | x |
+|            | /user/info/    | x | x | modify a user's information | x | x |
+| User, Club | /user/:id/club/manage/    | get user's managing clubs | x | x | x | x |
+|            | /user/:id/club/like/    | get user's liking clubs | x | add a club to user's liking club lists | x | x |
+|            | /user/:id/club/apply/    | get user's applied clubs | x | add a club to user's applied club lists | x | x |
+|            | /user/:id/club/recommend/    | get recommended clubs for user | x | x | x | x |
+|User, Somoim| /user/:id/somoim/manage/    | get user's managing somoims | x | x | x | x |
+|            | /user/:id/somoim/like/    | get user's liking somoims | x | add a somoim to user's liking somoim list | x | x |
+|            | /user/:id/somoim/join/    | get user's joined somoims | x | add a somoim to user's joined somoim list | x | x |
+|            | /user/:id/somoim/recommend/    | get recommended somoims for user | x | x | x | x |
+| Club       | /club/:id/        | get a specific club's information | modify club's information | x | x | x |
+|            | /club/list/       | get all club's information | x | x | x | x |
+|            | /club/:id/hits/       | x | x | increase club's hit count | x | x |
+|            | /club/:id/application/       | get specific user's applcation data | upload application's file data | modify application data for a specific user | x | x |
+|            | /club/:id/application/form/       | get club's default applcation form data | x | modify application data for a specific user | x | x |
+|            | /club/:id/application/list/       | get all application's for club | x | x | x | x |
+| Somoim     | /somoim/:id/      | get a specific somoim's information | x | x | x | x |
+|            | /somoim/list/     | get all somoim's information | x | x | x | x |
+|            | /somoim/:id/hits/       | x | x | increase somoim's hit count | x | x |
+| Category   | /category/list/   | get all category's information | x | x | x | x |
+| Department | /dept/list/ | get all department's information | x | x | x | x |
+| Major      | /major/list/      | get all major's information | x | x | x | x |
+| Tag      | /tag/list/      | get all tag's information | x | x | x | x |
 
 # 3. Implementation Plan
 
