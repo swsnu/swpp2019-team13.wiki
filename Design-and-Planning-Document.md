@@ -109,24 +109,10 @@ This is frontend containers, components, and reducers. There are attributes and 
 ![front_component](https://user-images.githubusercontent.com/44594966/67072817-aeca0200-f1c0-11e9-85a6-7b673012abd6.png)
 
 ### (2) Frontend Algorithms
-#### Containers
-1) ClubMain
-  - getClubList()
-    - fetch all club list to display RecommendClub and AllClub
-    - internal interface : club - get_club_list
-  - onClickClubRegisterButton()
-    - performed when user click ClubRegisterButton
-    - navigate to ClubRegister component
 
-2) SomoimMain
-  - getSomoimList()
-    - fetch all somoim list to display RecommendSomoim and AllSomoim
-    - internal interface : somoim - get_somoim_list
-  - onClickSomiomCreateButton()
-    - performed when user click SomoimCreateButton
-    - navigate to SomoimCreate component
 
-#### Components
+#### Header Components
+
 1) Header
 * Not Logged In state
   - onClickSignInButton()
@@ -151,19 +137,36 @@ This is frontend containers, components, and reducers. There are attributes and 
     - post new login information in backend, and redirect to ClubMain
     - internal interface : user - sign_up
 
-3) ClubCard
+3) Login
+  - onClickLoginButton()
+    - try sign in with given username and password. After validation, render Logged In state.
+    - internal interface : user - sign_in
+
+
+#### Club Components
+
+1) ClubMain
+  - getClubList():
+    - fetch all club list
+  - getRecommendedClubList():
+    - fetch recommended club list
+  - onClickClubRegisterButton()
+    - performed when user click ClubRegisterButton
+    - navigate to ClubRegister component
+
+2) ClubCard
   - onClickCard()
     - pop up ClubDetail Modal
     - internal interface : club - get_club_by_id
 
-4) ClubDetail
+3) ClubDetail
   - onClickLikeButton()
     - increase Like quantity in ClubCard and ClubDetail
     - Like button will toggled into 'Unlike'
   - onClickApplyButton()
     - update all backends related to applying club and close modal
 
-5) ClubRegister
+4) ClubRegister
   - onClickUploadPicture()
     - upload Authorization picture with Filesystem API
   - onClickRegisterButton()
@@ -171,12 +174,23 @@ This is frontend containers, components, and reducers. There are attributes and 
     - close modal
     - internal interface : club - post_club
 
-6) SomoimCard
+#### Somoim Components
+
+1) SomoimMain
+  - getSomoimList()
+    - fetch all somoim list
+  - getRecommendedSomoimList()
+    - fetch recommended somoim list
+  - onClickSomiomCreateButton()
+    - performed when user click SomoimCreateButton
+    - navigate to SomoimCreate component
+
+2) SomoimCard
   - onClickCard()
     - pop up SomoimDetail Modal
     - internal interface : somoim - get_somoim_by_id
 
-7) SomoimDetail
+3) SomoimDetail
   - onClickLikeButton()
     - increase Like quantity in SomoimCard and SomoimDetail
     - Like button will toggled into 'Unlike'
@@ -184,16 +198,11 @@ This is frontend containers, components, and reducers. There are attributes and 
     - update all backends related to joining somoim and close modal
     - increase number of joiner in SomoimCard and SomoimDetail
 
-8) SomoimCreate
+4) SomoimCreate
   - onClickConfirmButton()
     - create new somoim and close modal
     - user can see SomoimCard and SomoimDetail in SomoimMain page
     - internal interface : somoim - post_somoim
-
-9) Login
-  - onClickLoginButton()
-    - try sign in with given username and password. After validation, render Logged In state.
-    - internal interface : user - sign_in
 
 #### Reducers
 1) club
