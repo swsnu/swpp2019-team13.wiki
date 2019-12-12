@@ -254,29 +254,71 @@ This is frontend containers, components, and reducers. There are attributes and 
 
 
 #### Reducers
-1) club
-  - get_club_list
-    - return all club informations by list
-  - get_club_by_id
-    - return club information with specific id
-  - post_club
-    - post new club into backend
-2) somoim
-  - get_somoim_list
-    - return all somoim informations by list
-  - get_somoim_by_id
-    - return somoim information with specific id
-  - post_somoim
-    - post new somoim into backend
-3) user
-  - sign_in
+1) user
+  - signIn
     - update login state from false to true
-  - sign_out
+  - signOut
     - update login state from true to false
-  - sign_up
+  - signUp
     - add new user’s information
-  - get_user_by_id
+  - getLoginInfo
     - return user’s information with specific id
+  - putUserInformation
+    - update user’s information with specific id
+  - getManagingClubs
+    - fetch user's managing club list
+  - getLikedClubs
+    - fetch user's liked club list
+  - getAppliedClubs
+    - fetch user's applied club list
+  - getManagingSomoims
+    - fetch user's managing somoim list
+  - getLikedSomoims
+    - fetch user's liked somoim list
+  - getJoinedSomoims
+    - fetch user's joined somoim list
+  - addLikedClub
+    - put a club to user's like club list
+  - addAppliedClub
+    - put a club to user's applied club list
+  - addManagingSomoim
+    - put a somoim to user's manaing somoim list
+  - addLikedSomoim
+    - put a somoim to user's like somoim list
+  - addJoinedSomoim
+    - put a club to user's joined somoim list
+
+2) club
+  - getClubList
+    - return all club informations by list
+  - getClubByID
+    - return club information with specific id
+  - putClubInformation
+    - update club's information
+  - postClubPoster
+    - upload club's poster image data
+  - getApplicationList
+    - fetch all applications for the club
+  - getApplicationByID
+    - fetch a specific application for the club by ID
+  - putApplicationByID
+    - update a specific application for the club by ID
+  - getApplicationFormByID
+    - fetch default application form of the club by ID
+  - putApplicationFormByID
+    - update default application form of the club by ID
+  - addClubHitCount
+    - update club's hit count
+
+
+3) somoim
+  - getSomoimList
+    - return all somoim informations by list
+  - postSomoim
+    - post new somoim into backend
+  - addSomoimHitCount
+    - update somoim's hit count
+
 
 ### (3) Frontend Relations
 This is relations between components.
