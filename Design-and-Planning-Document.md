@@ -204,6 +204,55 @@ This is frontend containers, components, and reducers. There are attributes and 
     - user can see SomoimCard and SomoimDetail in SomoimMain page
     - internal interface : somoim - post_somoim
 
+
+#### MyPage Components
+
+1) MyPage
+  - getManagingClubs()
+    - fetch user's managing clubs
+  - getLikedClubs()
+    - fetch user's liked clubs
+  - getAppliedClubs()
+    - fetch user's applied clubs
+  - getManagingSomoims()
+    - fetch user's managing somoims
+  - getLikedSomoims()
+    - fetch user's liked somoims
+  - getJoinedSomoims()
+    - fetch user's joined somoims
+
+2) SelfInfoTab
+  - onPutUserInformation(userInfo)
+    - update user's new information
+
+3) (other tabs)
+
+
+#### Club Manage Components
+
+1) ClubManageMain
+  - getClubByID(id)
+    - fetch specific club's information by ID
+
+2) ClubInfoTab
+  - putClubInformation(clubinfo)
+    - update club's new information
+  - postClubPoster(poster_files)
+    - update club's file data
+
+3) ApplicationFormTab
+  - getApplicationFormByID(id)
+    - fetch application form data for the club by ID
+  - putApplicationFormByID(id,form)
+    - update application form data for the club
+
+4) ApplicantTab
+  - getUserList()
+    - fetch all user's public information
+  - getApplicationList()
+    - fetch application list's for the club
+
+
 #### Reducers
 1) club
   - get_club_list
