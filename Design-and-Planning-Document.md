@@ -18,7 +18,7 @@ Below are our model's relational schema diagram. Our backend server - implemente
 ## 2) View
 This is user interface for view design.
 
-![view-Sprint 4](https://user-images.githubusercontent.com/44594966/68221569-f78d1200-002c-11ea-9685-28f84e963767.png)
+![view_sprint6](https://user-images.githubusercontent.com/44594966/70844638-7d4f7900-1e87-11ea-891f-d47d0e823a11.png)
 
 1. Header
 - Display ‘Club’ button, ‘Somoim’ button, and User related feature.
@@ -106,7 +106,7 @@ Controller in our system is axios libary that sends REST requests to the Model s
 ### (1) Frontend Components
 This is frontend containers, components, and reducers. There are attributes and methods in each box.
 
-![front_component](https://user-images.githubusercontent.com/44594966/67072817-aeca0200-f1c0-11e9-85a6-7b673012abd6.png)
+![frontend_component_sprint_6](https://user-images.githubusercontent.com/44594966/70844639-7d4f7900-1e87-11ea-9f00-91385aec539a.png)
 
 ### (2) Frontend Algorithms
 
@@ -127,6 +127,8 @@ This is frontend containers, components, and reducers. There are attributes and 
   - onClickSignOutButton()
     - sign out and render Not Logged In state
     - internal interface : user - sign_out
+  - onClickMyPageButton()
+    - redirect to MyPage
   - onClickMainPageButton()
     - redirect to ClubMain page
   - onClickSomoimButton()
@@ -136,12 +138,6 @@ This is frontend containers, components, and reducers. There are attributes and 
   - onClickConfirmButton()
     - post new login information in backend, and redirect to ClubMain
     - internal interface : user - sign_up
-
-3) Login
-  - onClickLoginButton()
-    - try sign in with given username and password. After validation, render Logged In state.
-    - internal interface : user - sign_in
-
 
 #### Club Components
 
@@ -165,6 +161,9 @@ This is frontend containers, components, and reducers. There are attributes and 
     - Like button will toggled into 'Unlike'
   - onClickApplyButton()
     - update all backends related to applying club and close modal
+  - onClickTag()
+    - Search Clubs which have corresponding tag
+    - Redirect to ClubTagSearchPage
 
 4) ClubRegister
   - onClickUploadPicture()
@@ -197,6 +196,9 @@ This is frontend containers, components, and reducers. There are attributes and 
   - onClickJoinButton()
     - update all backends related to joining somoim and close modal
     - increase number of joiner in SomoimCard and SomoimDetail
+  - onClickTag()
+    - Search Somoims which have corresponding tag
+    - Redirect to SomoimTagSearchPage
 
 4) SomoimCreate
   - onClickConfirmButton()
@@ -222,11 +224,15 @@ This is frontend containers, components, and reducers. There are attributes and 
     - fetch user's joined somoims
 
 2) SelfInfoTab
-  - onPutUserInformation(userInfo)
+  - onClickConfirmButton()
     - update user's new information
+    - internal interface : user - put_user_information
 
-3) (other tabs)
+3) AppliedClubTab / JoinedSomoimTab / LikedClubTab / LikedSomoimTab / ManagingSomoimTab
 
+4) ManagingClubTab
+  - onClickManagingClub()
+    - Redirect to ClubManageMain Page
 
 #### Club Manage Components
 
@@ -239,6 +245,9 @@ This is frontend containers, components, and reducers. There are attributes and 
     - update club's new information
   - postClubPoster(poster_files)
     - update club's file data
+  - onClickTagExtractButton()
+    - Extract tag from description
+    - internal interface : tag - get_extracted_tag
 
 3) ApplicationFormTab
   - getApplicationFormByID(id)
@@ -340,11 +349,11 @@ This is frontend containers, components, and reducers. There are attributes and 
 ### (3) Frontend Relations
 This is relations between components.
 
-![front_component_service](https://user-images.githubusercontent.com/44594966/67072822-b12c5c00-f1c0-11e9-8c6a-04c9783a1746.png)
+![frontend_component_relation_sprint6](https://user-images.githubusercontent.com/44594966/70844640-7d4f7900-1e87-11ea-8d34-2bf4697306af.png)
 
 This is relations between reducers and components.
 
-![front_component_relation](https://user-images.githubusercontent.com/44594966/67072826-b2f61f80-f1c0-11e9-9276-97cdf8c40a7e.png)
+![front_service_sprint6](https://user-images.githubusercontent.com/44594966/70844684-0c5c9100-1e88-11ea-96d7-00cd15e15963.png)
 
 ## 2) Backend Design
 
@@ -428,3 +437,4 @@ We aim to optimize backend server's performance gradually. Load testing by Locus
 * _Rev. 1.0 ㅡ 2019-10-19 ㅡ initial version_
 * _Rev. 1.1 ㅡ 2019-11-02 ㅡ modified in sprint3_
 * _Rev. 1.11 ㅡ 2019-11-06 ㅡ view design updated in sprint4_
+* _Rev. 1.2 ㅡ 2019-12-14 ㅡ model / view / frontend component design updated in sprint6
